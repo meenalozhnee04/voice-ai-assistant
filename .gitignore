@@ -1,0 +1,25 @@
+# Python
+backend/venv/
+backend/**/__pycache__/
+*.pyc
+
+# Audio files generated at runtime
+backend/audio/*.wav
+
+# Chat history (private data)
+backend/app/data/chats.json
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
