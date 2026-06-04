@@ -151,7 +151,7 @@ Install the following software before running the project:
 ## Clone Repository
 
 ```bash
-git clone https://github.com/Meenalozhnee/voice-ai-assistant.git
+git clone https://github.com/meenalozhnee04/voice-ai-assistant.git
 
 cd voice-ai-assistant
 ```
